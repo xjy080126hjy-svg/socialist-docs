@@ -1,0 +1,32 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+/其他/无产阶级文化大革命参考资料.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛主席哲学著作学习文件汇编上.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛主席哲学著作学习文件汇编下.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛主席哲学著作学习文件汇编中.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东同志国际问题言论选录.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东哲学思想资料选辑（上册）.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东哲学思想资料选辑（下册）.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东的读书人生.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东评点《智囊》全译本（上下册）.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东评点古今诗书文章（上中下册）.epub filter=lfs diff=lfs merge=lfs -text
+/其他/毛泽东诗词笺释.epub filter=lfs diff=lfs merge=lfs -text
+/其他/胡乔木回忆毛泽东.epub filter=lfs diff=lfs merge=lfs -text
+/其他/西行漫记（红星照耀中国）.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东在延安丛书/延安时期毛泽东外交战略.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东在延安丛书/延安时期毛泽东统战思想.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东在延安丛书/延安时期毛泽东著述提要.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东在延安丛书/毛泽东和延安时代.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东在延安丛书/毛泽东在延安纪事.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东年谱/毛泽东军事年谱.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第一卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第七卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第三卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第二卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第五卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第八卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第六卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东文集/毛泽东文集_第四卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东离京巡视纪实/毛泽东离京巡视纪实_上卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东离京巡视纪实/毛泽东离京巡视纪实_下卷.epub filter=lfs diff=lfs merge=lfs -text
+/毛泽东离京巡视纪实/毛泽东离京巡视纪实_中卷.epub filter=lfs diff=lfs merge=lfs -text
